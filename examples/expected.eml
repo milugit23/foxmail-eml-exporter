@@ -1,0 +1,10 @@
+From: Example Sender <sender@example.com>
+To: Example User <user@example.com>
+Subject: Synthetic test message
+Date: Mon, 01 Jan 2024 00:00:00 +0000
+Message-ID: <test-0001@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+This is a synthetic message generated for testing only.
+It contains no real personal data.

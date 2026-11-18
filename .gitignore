@@ -1,0 +1,35 @@
+# 字节码 / 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 构建产物
+build/
+dist/
+
+# 导出结果
+export/
+examples/out/
+*.eml
+!examples/expected.eml
+
+# 本地存储目录
+/Storage/
+/Foxmail/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# 临时文件
+*.log
+*.tmp
